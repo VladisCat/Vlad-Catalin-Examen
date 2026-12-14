@@ -1,0 +1,5 @@
+Maria - Product Owner / manager de proiect
+Andrei - Dezvoltator (Dev)
+Ion - Designer UI/UX
+Ana - Operațiuni (Ops)
+Dorin - Operațiuni (Ops) / securitate
